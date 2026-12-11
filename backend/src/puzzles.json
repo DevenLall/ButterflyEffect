@@ -1,0 +1,54 @@
+[
+  {
+    "ending": "November 9, 1989: the Berlin Wall falls.",
+    "events": [
+      { "text": "East Germany drafts new rules letting citizens travel west, meant to start the next day." },
+      {
+        "text": "Spokesman Günter Schabowski is handed the rules just before a live press conference, without being briefed.",
+        "key": "the spokesman announced the rules without knowing the details",
+        "accept": ["he wasn't briefed", "given a note last minute", "didn't read the memo"],
+        "examples": [
+          { "guess": "the spokesman got the note without being told the details", "score": 3 },
+          { "guess": "there was a press conference", "score": 1 },
+          { "guess": "Reagan gave a speech", "score": 0 }
+        ]
+      },
+      {
+        "text": "Asked when the rules start, he says: \"immediately, without delay.\"",
+        "key": "he said the border opens immediately",
+        "accept": ["said immediately", "announced it too early", "said it starts now"],
+        "examples": [
+          { "guess": "he said it starts right away", "score": 3 },
+          { "guess": "he made a mistake on TV", "score": 2 },
+          { "guess": "the leader resigned", "score": 0 }
+        ]
+      },
+      { "text": "West German TV news reports that the border is open." },
+      {
+        "text": "Thousands of East Berliners crowd the Bornholmer Straße checkpoint.",
+        "key": "crowds gather at a border checkpoint",
+        "accept": ["people rushed the border", "crowds at the checkpoint"],
+        "examples": [
+          { "guess": "huge crowds went to the border crossing", "score": 3 },
+          { "guess": "people protested", "score": 1 },
+          { "guess": "the army was called in", "score": 0 }
+        ]
+      },
+      {
+        "text": "Overwhelmed, guard officer Harald Jäger opens the gate.",
+        "key": "a guard opens the checkpoint gate",
+        "accept": ["the guards let them through", "the gate was opened"],
+        "examples": [
+          { "guess": "the border guards gave up and opened the gate", "score": 3 },
+          { "guess": "the guards were confused", "score": 1 },
+          { "guess": "people climbed the wall with ladders", "score": 0 }
+        ]
+      }
+    ],
+    "story": "A rushed announcement by a spokesman who hadn't read the details opened a border that had been closed for 28 years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+      "https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
+    ]
+  }
+]
